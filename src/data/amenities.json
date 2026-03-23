@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "icon": "Wifi",
+    "title": "Free High-Speed WiFi",
+    "description": "Stay connected with complimentary high-speed internet available throughout the resort."
+  },
+  {
+    "id": 2,
+    "icon": "Mountain",
+    "title": "Mountain Views",
+    "description": "Enjoy breathtaking views of the Annapurna range and Machhapuchhre (Fishtail) from our terrace."
+  },
+  {
+    "id": 3,
+    "icon": "Plane",
+    "title": "Airport Pickup",
+    "description": "We offer convenient airport pickup and drop-off services from Pokhara Airport."
+  },
+  {
+    "id": 4,
+    "icon": "Waves",
+    "title": "Kayak Rental",
+    "description": "Explore Phewa Lake with our kayak and rowboat rental service, available right at the lakefront."
+  },
+  {
+    "id": 5,
+    "icon": "Flower2",
+    "title": "Yoga & Meditation",
+    "description": "Join our daily sunrise yoga sessions led by experienced instructors on our rooftop terrace."
+  },
+  {
+    "id": 6,
+    "icon": "UtensilsCrossed",
+    "title": "Organic Restaurant",
+    "description": "Savor farm-to-table Nepali and continental cuisine prepared with locally sourced ingredients."
+  },
+  {
+    "id": 7,
+    "icon": "Car",
+    "title": "Tour Arrangements",
+    "description": "We arrange guided tours to Sarangkot, World Peace Pagoda, Davis Falls, and more."
+  },
+  {
+    "id": 8,
+    "icon": "Bike",
+    "title": "Bicycle Rental",
+    "description": "Explore Lakeside and beyond on our well-maintained bicycles, available for daily rental."
+  },
+  {
+    "id": 9,
+    "icon": "ShowerHead",
+    "title": "Hot Water 24/7",
+    "description": "Enjoy round-the-clock hot water supplied by our solar heating system."
+  },
+  {
+    "id": 10,
+    "icon": "TreePine",
+    "title": "Garden Lounge",
+    "description": "Relax in our beautifully maintained tropical garden with hammocks and lounge seating."
+  },
+  {
+    "id": 11,
+    "icon": "ShieldCheck",
+    "title": "24/7 Security",
+    "description": "Feel safe with our round-the-clock security service and CCTV monitoring."
+  },
+  {
+    "id": 12,
+    "icon": "Sparkles",
+    "title": "Daily Housekeeping",
+    "description": "Enjoy fresh linens and a spotlessly clean room with our daily housekeeping service."
+  }
+]

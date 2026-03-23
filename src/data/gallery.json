@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "category": "Views",
+    "src": "https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=600",
+    "caption": "Phewa Lake at Sunrise"
+  },
+  {
+    "id": 2,
+    "category": "Views",
+    "src": "https://images.unsplash.com/photo-1585409677983-0f6c41ca9c3b?w=600",
+    "caption": "Annapurna Range from Rooftop"
+  },
+  {
+    "id": 3,
+    "category": "Rooms",
+    "src": "https://images.unsplash.com/photo-1590490360182-c33d955e4c47?w=600",
+    "caption": "Lakeside Deluxe Room"
+  },
+  {
+    "id": 4,
+    "category": "Food",
+    "src": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600",
+    "caption": "Farm-to-Table Breakfast"
+  },
+  {
+    "id": 5,
+    "category": "Activities",
+    "src": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=600",
+    "caption": "Sunrise Yoga Session"
+  },
+  {
+    "id": 6,
+    "category": "Views",
+    "src": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600",
+    "caption": "Machhapuchhre (Fishtail) Peak"
+  },
+  {
+    "id": 7,
+    "category": "Rooms",
+    "src": "https://images.unsplash.com/photo-1618773928121-c32242e63f39?w=600",
+    "caption": "Mountain View Suite"
+  },
+  {
+    "id": 8,
+    "category": "Food",
+    "src": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=600",
+    "caption": "Traditional Dal Bhat"
+  },
+  {
+    "id": 9,
+    "category": "Activities",
+    "src": "https://images.unsplash.com/photo-1472745433479-4556f22e32c2?w=600",
+    "caption": "Kayaking on Phewa Lake"
+  },
+  {
+    "id": 10,
+    "category": "Rooms",
+    "src": "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=600",
+    "caption": "Garden Cottage Interior"
+  },
+  {
+    "id": 11,
+    "category": "Food",
+    "src": "https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?w=600",
+    "caption": "Continental Dinner Service"
+  },
+  {
+    "id": 12,
+    "category": "Activities",
+    "src": "https://images.unsplash.com/photo-1551632811-561732d1e306?w=600",
+    "caption": "Guided Trekking Tour"
+  },
+  {
+    "id": 13,
+    "category": "Views",
+    "src": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=600",
+    "caption": "Sunset Over the Lake"
+  },
+  {
+    "id": 14,
+    "category": "Rooms",
+    "src": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=600",
+    "caption": "Family Retreat Room"
+  },
+  {
+    "id": 15,
+    "category": "Activities",
+    "src": "https://images.unsplash.com/photo-1483721310020-03333e577078?w=600",
+    "caption": "Boating on Phewa Lake"
+  },
+  {
+    "id": 16,
+    "category": "Food",
+    "src": "https://images.unsplash.com/photo-1495214783159-3503fd1b572d?w=600",
+    "caption": "Fresh Garden Salad"
+  }
+]

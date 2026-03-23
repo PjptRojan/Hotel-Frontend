@@ -1,0 +1,51 @@
+/* Import Tailwind CSS v4 */
+@import "tailwindcss";
+
+/* Custom theme configuration */
+@theme {
+  --color-terracotta: #C2714F;
+  --color-terracotta-light: #d4916f;
+  --color-terracotta-dark: #a55c3a;
+  --color-cream: #FDF6EC;
+  --color-cream-dark: #f5e6d0;
+  --color-teal: #0D9488;
+  --color-teal-light: #14b8a6;
+  --color-teal-dark: #0a7a70;
+  --font-heading: 'Playfair Display', serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+/* Google Fonts import */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+
+/* Global styles */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-cream);
+  color: #2d2d2d;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-cream);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-terracotta);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-terracotta-dark);
+}

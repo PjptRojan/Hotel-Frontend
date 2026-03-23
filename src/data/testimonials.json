@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Sarah Mitchell",
+    "country": "Australia",
+    "rating": 5,
+    "text": "An absolute gem in Pokhara! The mountain views from our balcony were unreal. The staff treated us like family — even surprised us with a birthday cake. Will definitely return!",
+    "date": "2025-11"
+  },
+  {
+    "id": 2,
+    "name": "Takeshi Yamamoto",
+    "country": "Japan",
+    "rating": 5,
+    "text": "The perfect base for exploring Pokhara. Clean rooms, amazing food, and the rooftop yoga sessions were a highlight. The owners really understand hospitality.",
+    "date": "2025-10"
+  },
+  {
+    "id": 3,
+    "name": "Emma & Liam Cox",
+    "country": "United Kingdom",
+    "rating": 4,
+    "text": "We stayed in the Family Retreat Room and our kids absolutely loved the bunk beds. The garden is gorgeous and safe for children. Great value for money too.",
+    "date": "2025-12"
+  },
+  {
+    "id": 4,
+    "name": "Priya Sharma",
+    "country": "India",
+    "rating": 5,
+    "text": "Farmhouse Resort exceeded all expectations. The lakeside location is magical, and the organic restaurant serves the best dal bhat we had in Nepal. Highly recommended!",
+    "date": "2026-01"
+  },
+  {
+    "id": 5,
+    "name": "Marco Bernstein",
+    "country": "Germany",
+    "rating": 5,
+    "text": "Stayed here for a week after completing the Annapurna Circuit. The hot showers, comfortable beds, and peaceful garden were exactly what I needed. Five stars!",
+    "date": "2026-02"
+  }
+]

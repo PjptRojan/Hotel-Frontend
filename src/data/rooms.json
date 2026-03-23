@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name": "Lakeside Deluxe Room",
+    "slug": "lakeside-deluxe",
+    "bedType": "King Bed",
+    "maxOccupancy": 2,
+    "basePriceNPR": 4500,
+    "peakPriceNPR": 5850,
+    "shortDescription": "Wake up to panoramic views of Phewa Lake from your private balcony.",
+    "description": "Our Lakeside Deluxe Room offers a serene escape with floor-to-ceiling windows framing Phewa Lake and the Annapurna range. Furnished with a plush king bed, handcrafted wooden furniture, and locally woven textiles. The private balcony is perfect for morning tea while watching the sunrise paint the mountains.",
+    "amenities": ["wifi", "lake-view", "balcony", "air-conditioning", "minibar", "room-service"],
+    "images": [
+      "https://images.unsplash.com/photo-1590490360182-c33d955e4c47?w=800",
+      "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800",
+      "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=800",
+      "https://images.unsplash.com/photo-1618773928121-c32242e63f39?w=800"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1590490360182-c33d955e4c47?w=600",
+    "featured": true
+  },
+  {
+    "id": 2,
+    "name": "Mountain View Suite",
+    "slug": "mountain-view-suite",
+    "bedType": "King Bed + Sofa Bed",
+    "maxOccupancy": 3,
+    "basePriceNPR": 7500,
+    "peakPriceNPR": 9750,
+    "shortDescription": "A spacious suite with breathtaking Annapurna mountain views and a sitting area.",
+    "description": "The Mountain View Suite is our most luxurious room, featuring a separate sitting area with panoramic mountain views. The suite includes a king bed with premium linens, a sofa bed for an extra guest, a writing desk, and an en-suite bathroom with a rain shower. Traditional Nepali artwork adorns the walls.",
+    "amenities": ["wifi", "mountain-view", "balcony", "air-conditioning", "minibar", "room-service", "bathtub", "workspace"],
+    "images": [
+      "https://images.unsplash.com/photo-1618773928121-c32242e63f39?w=800",
+      "https://images.unsplash.com/photo-1591088398332-8a7791972843?w=800",
+      "https://images.unsplash.com/photo-1590490360182-c33d955e4c47?w=800",
+      "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1618773928121-c32242e63f39?w=600",
+    "featured": true
+  },
+  {
+    "id": 3,
+    "name": "Garden Cottage Room",
+    "slug": "garden-cottage",
+    "bedType": "Twin Beds",
+    "maxOccupancy": 2,
+    "basePriceNPR": 3500,
+    "peakPriceNPR": 4550,
+    "shortDescription": "A cozy ground-floor room surrounded by our lush tropical garden.",
+    "description": "Nestled among our tropical gardens, the Garden Cottage Room offers tranquil seclusion. Two comfortable twin beds, terracotta tile floors, and wooden shutters create an authentic Nepali ambiance. Step outside to a small patio with garden seating — perfect for reading or birdwatching.",
+    "amenities": ["wifi", "garden-view", "air-conditioning", "room-service", "patio"],
+    "images": [
+      "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=800",
+      "https://images.unsplash.com/photo-1590490360182-c33d955e4c47?w=800",
+      "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800",
+      "https://images.unsplash.com/photo-1591088398332-8a7791972843?w=800"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=600",
+    "featured": false
+  },
+  {
+    "id": 4,
+    "name": "Family Retreat Room",
+    "slug": "family-retreat",
+    "bedType": "Queen Bed + Bunk Bed",
+    "maxOccupancy": 4,
+    "basePriceNPR": 6000,
+    "peakPriceNPR": 7800,
+    "shortDescription": "Spacious family room with a queen bed, bunk bed, and play area for children.",
+    "description": "Designed for families, this spacious room features a comfortable queen bed and a charming wooden bunk bed that kids will love. The room includes a small play corner, an en-suite bathroom, and a private balcony overlooking the garden. Extra child-friendly amenities are provided on request.",
+    "amenities": ["wifi", "garden-view", "balcony", "air-conditioning", "room-service", "family-friendly"],
+    "images": [
+      "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800",
+      "https://images.unsplash.com/photo-1618773928121-c32242e63f39?w=800",
+      "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=800",
+      "https://images.unsplash.com/photo-1590490360182-c33d955e4c47?w=800"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=600",
+    "featured": true
+  }
+]
